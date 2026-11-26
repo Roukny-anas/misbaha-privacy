@@ -1,8 +1,8 @@
 # Privacy Policy | سياسة الخصوصية
 
-**Misbaha | المسبحة**
+**Misbaha | مسبحة**
 
-Last updated: [DATE]
+Last updated: 15/11/2026
 
 ---
 
@@ -10,7 +10,7 @@ Last updated: [DATE]
 
 **1. Who this policy applies to**
 
-This Privacy Policy applies to the mobile app "Misbaha" (المسبحة), published by [YOUR NAME] ("the developer").
+This Privacy Policy applies to the mobile app "Misbaha" (مسبحة), published by ITRIVA ("the developer").
 
 **2. Data we collect**
 
@@ -22,7 +22,7 @@ All data stays on your device. It is deleted when you uninstall the app or clear
 
 **4. Privacy contact**
 
-For any privacy question or request, contact: [YOUR EMAIL]
+For any privacy question or request, use the developer contact details shown on the app's Google Play page.
 
 ---
 
@@ -30,9 +30,11 @@ For any privacy question or request, contact: [YOUR EMAIL]
 
 <h2>العربية</h2>
 
+<p>آخر تحديث: 15/11/2026</p>
+
 <p><strong>١. على من تنطبق هذه السياسة</strong></p>
 
-<p>تنطبق سياسة الخصوصية هذه على تطبيق «المسبحة» (Misbaha)، الذي نشره [YOUR NAME] («المطوّر»).</p>
+<p>تنطبق سياسة الخصوصية هذه على تطبيق «مسبحة» (Misbaha)، الذي نشره ITRIVA («المطوّر»).</p>
 
 <p><strong>٢. البيانات التي نجمعها</strong></p>
 
@@ -44,6 +46,6 @@ For any privacy question or request, contact: [YOUR EMAIL]
 
 <p><strong>٤. جهة الاتصال للخصوصية</strong></p>
 
-<p>لأي سؤال أو طلب يتعلق بالخصوصية، تواصل عبر: [YOUR EMAIL]</p>
+<p>لأي سؤال أو طلب يتعلق بالخصوصية، استخدم بيانات التواصل مع المطوّر المعروضة في صفحة التطبيق على متجر Google Play.</p>
 
 </div>
